@@ -1,0 +1,11 @@
+prefix=/root/autodl-tmp/PotNet/gls
+exec_prefix=/root/autodl-tmp/PotNet/gls
+libdir=/root/autodl-tmp/PotNet/gls/lib
+includedir=/root/autodl-tmp/PotNet/gls/include
+GSL_CBLAS_LIB=-lgslcblas
+
+Name: GSL
+Description: GNU Scientific Library
+Version: 2.5
+Libs: -L/root/autodl-tmp/PotNet/gls/lib -lgsl ${GSL_CBLAS_LIB} -lm -lm 
+Cflags: -I/root/autodl-tmp/PotNet/gls/include

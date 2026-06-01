@@ -1,0 +1,11 @@
+{
+  "benchmark_file": "Prediction of binary classification of perovskite",
+  "dataset": "pvk",
+  "output_path": "/root/autodl-tmp/PotNet/data",
+  "prop": "1",
+  "methods": "AI",
+  "id_tag": "jid",
+  "n_train": 775,
+  "n_val": 94,
+  "n_test": 94
+}
